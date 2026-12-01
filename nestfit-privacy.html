@@ -22,12 +22,12 @@ footer{margin-top:2.5rem;color:#5d6f65;font-size:.9rem;text-align:center}
 <div class="bd">
 
 <h1>Nest Fit — Chính sách quyền riêng tư</h1>
-<div class="ngay">Nhà phát triển: <b>PixPop</b> (Nguyễn Lưu Hồng Hải) · Tên gói: <code>com.pixpop.nestfit</code> · Có hiệu lực từ: <b>07/09/2026</b> · Cập nhật: <b>21/11/2026</b> (bản 2.3: thêm bản iOS trên App Store; thêm mục 10 — bảng xếp hạng; mục 2 banner chỉ trong màn chơi; mục 8, 9 áp dụng cả iOS)</div>
+<div class="ngay">Nhà phát triển: <b>PixPop</b> (Nguyễn Lưu Hồng Hải) · Tên gói: <code>com.pixpop.nestfit</code> · Có hiệu lực từ: <b>07/09/2026</b> · Cập nhật: <b>01/12/2026</b> (bản 2.5: người chơi tự đặt tên hiển thị trên bảng xếp hạng — mục 10; trước đó, bản 2.3: thêm bản iOS trên App Store; thêm mục 10 — bảng xếp hạng; mục 2 banner chỉ trong màn chơi; mục 8, 9 áp dụng cả iOS)</div>
 
 <div class="hop">
 
 <h2>1. Thu thập dữ liệu</h2>
-<p>Nest Fit <b>không yêu cầu đăng nhập</b> và không hỏi tên, email, số điện thoại hay danh bạ của người chơi. Nhà phát triển không tự thu thập hay lưu trữ thông tin cá nhân nào trên máy chủ riêng. Tuy vậy, các bộ công cụ của Google gắn trong trò chơi — <b>Google AdMob</b> (mục 2), <b>Google Analytics for Firebase</b> (mục 8) và <b>Firebase Remote Config / Firebase Installations</b> (mục 9) — tự thu thập một số dữ liệu về thiết bị và cách sử dụng, như mô tả ở các mục đó.</p>
+<p>Nest Fit <b>không yêu cầu đăng nhập</b> và không hỏi email, số điện thoại hay danh bạ của người chơi; tên chỉ có khi người chơi <b>tự chọn</b> một tên hiển thị trên bảng xếp hạng (mục 10). Nhà phát triển không tự thu thập hay lưu trữ thông tin cá nhân nào trên máy chủ riêng. Tuy vậy, các bộ công cụ của Google gắn trong trò chơi — <b>Google AdMob</b> (mục 2), <b>Google Analytics for Firebase</b> (mục 8) và <b>Firebase Remote Config / Firebase Installations</b> (mục 9) — tự thu thập một số dữ liệu về thiết bị và cách sử dụng, như mô tả ở các mục đó.</p>
 <p>Chính sách này áp dụng cho bản <b>Android (Google Play)</b> và bản <b>iOS (App Store)</b>; chỗ nào chỉ đúng với một nền tảng sẽ ghi rõ.</p>
 <p>Tiến trình chơi (số xu, số mạng, màn đã qua, sao đạt được, vật phẩm đã mua bằng xu trong game) được lưu <b>ngay trên máy của bạn</b>. Gỡ trò chơi là dữ liệu đó mất theo. Riêng <b>số sao và số màn đã qua</b> được gửi lên máy chủ bảng xếp hạng để xếp hạng — xem <a href="#xep-hang">mục 10</a>.</p>
 <p>Trò chơi cần kết nối internet để hiển thị quảng cáo và để kiểm tra xem có bản cập nhật mới trên CH Play hay không, và để nhận cấu hình bật/tắt tính năng từ máy chủ Firebase (<a href="#cau-hinh">mục 9</a>).</p>
@@ -87,19 +87,20 @@ footer{margin-top:2.5rem;color:#5d6f65;font-size:.9rem;text-align:center}
 <li><b>Firebase Authentication</b> tạo cho mỗi lần cài trò chơi một <b>mã người dùng ẩn danh</b> (không gắn với tên, email hay số điện thoại);</li>
 <li><b>Firebase App Check</b> (Android: Google Play Integrity · iOS: Apple App Attest) kiểm tra yêu cầu đến từ bản trò chơi thật tải từ cửa hàng, để chống gian lận điểm;</li>
 <li>trò chơi gửi lên máy chủ: thể loại màn, số màn, số sao, số bước đi, dấu vân tay của màn và <b>mã nước 2 chữ</b> của thiết bị (để hiện cờ). Máy chủ lưu điểm, hạng, giải và phần thưởng xu của bạn;</li>
-<li>tên trên bảng do trò chơi <b>tự đặt ngẫu nhiên</b> (ví dụ «Rắn Lá 7740»); người chơi không nhập tên.</li>
+<li>tên trên bảng mặc định do trò chơi <b>tự đặt ngẫu nhiên</b> (ví dụ «Rắn Lá 7740»). Từ bản 2.5, người chơi có thể <b>tự chọn một tên hiển thị</b> (biệt danh, 3–16 ký tự, tối đa 3 lần). Tên này <b>hiện công khai</b> cho mọi người chơi trên bảng xếp hạng — xin đừng dùng họ tên thật hay thông tin cá nhân.</li>
 </ul>
+<p><b>Kiểm duyệt tên:</b> máy chủ chặn tên tục tĩu, xúc phạm hoặc mạo danh. Người chơi có thể <b>báo cáo</b> một tên hoặc <b>chặn</b> (ẩn) một người chơi ngay trên bảng xếp hạng. Tên bị nhiều người báo cáo sẽ tự đổi về tên ngẫu nhiên và tạm khoá đặt tên 7 ngày; báo cáo được lưu để nhà phát triển xem xét. Có thể báo cáo nội dung xấu qua email ở mục 7.</p>
 <p>Dữ liệu được mã hoá khi truyền (TLS), chỉ dùng để xếp hạng và trao thưởng, không dùng để quảng cáo, và được Google xử lý theo <a href="https://firebase.google.com/support/privacy">Quyền riêng tư và bảo mật trong Firebase</a>. Muốn xoá điểm trên bảng xếp hạng, xin gửi email (mục 7) kèm tên hiển thị trên bảng.</p>
 
 </div>
 
 <h1>Nest Fit — Privacy Policy</h1>
-<div class="ngay">Developer: <b>PixPop</b> (Nguyen Luu Hong Hai) · Package: <code>com.pixpop.nestfit</code> · Effective: <b>7 September 2026</b> · Updated: <b>21 November 2026</b> (version 2.3: added the iOS version on the App Store; added section 10 — leaderboards; section 2 banners only in levels; sections 8 and 9 now also apply to iOS)</div>
+<div class="ngay">Developer: <b>PixPop</b> (Nguyen Luu Hong Hai) · Package: <code>com.pixpop.nestfit</code> · Effective: <b>7 September 2026</b> · Updated: <b>1 December 2026</b> (version 2.5: players can choose their own leaderboard name — section 10; earlier, version 2.3: added the iOS version on the App Store; added section 10 — leaderboards; section 2 banners only in levels; sections 8 and 9 now also apply to iOS)</div>
 
 <div class="hop en">
 
 <h2>1. Data collection</h2>
-<p>Nest Fit <b>requires no sign-in</b> and never asks for your name, email, phone number or contacts. The developer does not collect or store any personal information on its own servers. However, Google SDKs built into the game — <b>Google AdMob</b> (section 2), <b>Google Analytics for Firebase</b> (section 8) and <b>Firebase Remote Config / Firebase Installations</b> (section 9) — automatically collect some device and usage data, as described in those sections.</p>
+<p>Nest Fit <b>requires no sign-in</b> and never asks for your email, phone number or contacts; a name exists only if you <b>choose</b> a display name for the leaderboards (section 10). The developer does not collect or store any personal information on its own servers. However, Google SDKs built into the game — <b>Google AdMob</b> (section 2), <b>Google Analytics for Firebase</b> (section 8) and <b>Firebase Remote Config / Firebase Installations</b> (section 9) — automatically collect some device and usage data, as described in those sections.</p>
 <p>This policy covers the <b>Android version (Google Play)</b> and the <b>iOS version (App Store)</b>; anything that applies to only one platform is marked.</p>
 <p>Game progress (coins, lives, levels cleared, stars earned, items bought with in-game coins) is stored <b>on your device</b>. Uninstalling the game removes it. Only your <b>stars and levels cleared</b> are sent to the leaderboard server for ranking — see <a href="#leaderboard">section 10</a>.</p>
 <p>The game needs an internet connection to show ads and to check Google Play for updates, and to receive feature on/off settings from Firebase servers (<a href="#remote-config">section 9</a>).</p>
@@ -159,8 +160,9 @@ footer{margin-top:2.5rem;color:#5d6f65;font-size:.9rem;text-align:center}
 <li><b>Firebase Authentication</b> creates an <b>anonymous user ID</b> for each install of the game (not linked to any name, email or phone number);</li>
 <li><b>Firebase App Check</b> (Android: Google Play Integrity · iOS: Apple App Attest) checks that requests come from the genuine game installed from the store, to prevent score cheating;</li>
 <li>the game sends to the server: level type, level number, stars, number of moves, a level fingerprint and the device's <b>2-letter country code</b> (to show a flag). The server stores your score, rank, league and coin rewards;</li>
-<li>the name on the board is <b>generated randomly</b> by the game (for example «Snake Leaf 7740»); players do not type a name.</li>
+<li>the name on the board is <b>generated randomly</b> by the game by default (for example «Snake Leaf 7740»). From version 2.5, players can <b>choose a display name</b> (a nickname, 3–16 characters, up to 3 times). This name is <b>shown publicly</b> to all players on the leaderboards — please do not use your real full name or any personal information.</li>
 </ul>
+<p><b>Name moderation:</b> the server blocks profane, offensive or impersonating names. Players can <b>report</b> a name or <b>block</b> (hide) a player directly on the leaderboard. A name reported by several players is reset to a random name and naming is locked for 7 days; reports are stored for review by the developer. You can also report objectionable content by email (section 7).</p>
 <p>Data is encrypted in transit (TLS), used only for ranking and rewards, not for advertising, and processed by Google under <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. To delete your leaderboard score, email us (section 7) with the name shown on the board.</p>
 
 </div>
