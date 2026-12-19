@@ -6,13 +6,13 @@
 h1,h2{color:#b45f1d}hr{margin:32px 0}.nen{background:#fdf3e7;border-left:4px solid #b45f1d;padding:8px 12px}</style></head><body>
 
 <h1>Chính sách quyền riêng tư — Lửa Rơm (Hay Hero)</h1>
-<p><i>Cập nhật: 16/12/2026 · Nhà phát triển: PixPop (Nguyễn Lưu Hồng Hải)</i></p>
+<p><i>Cập nhật: 19/12/2026 · Nhà phát triển: PixPop (Nguyễn Lưu Hồng Hải)</i></p>
 <p class="nen">Từ bản 4.8, trò chơi có tên quốc tế <b>Hay Hero</b> (trước đây là <b>Straw Fire</b>); tên tiếng Việt vẫn là <b>Lửa Rơm</b>. Áp dụng cho <b>bản Android (Google Play)</b> và <b>bản iOS (App Store)</b>. Chỗ nào chỉ đúng với một nền tảng sẽ ghi rõ «Android» hoặc «iOS».</p>
 
 <h2>1. Dữ liệu chúng tôi thu thập</h2>
 <p>Lửa Rơm <b>cần kết nối Internet để chơi</b>. Bản thân trò chơi <b>không thu thập, không lưu trữ và
 không chia sẻ</b> thông tin cá nhân của người chơi. Tiến trình chơi (xu, vật phẩm, màn chơi) được lưu
-ngay trên thiết bị của bạn. Từ bản 4.8, riêng <b>số sao mỗi cảnh và kết quả thử thách tuần</b> được gửi lên máy chủ để xếp hạng (mục 2c). Kết nối mạng được dùng để hiển thị quảng cáo,
+ngay trên thiết bị của bạn. Từ bản 4.8, riêng <b>số sao mỗi cảnh và kết quả thử thách tuần</b> được gửi lên máy chủ để xếp hạng (mục 2c). Từ bản 4.9, nếu bạn <b>tự đặt tên</b> trên bảng xếp hạng thì tên đó cũng được gửi lên máy chủ và hiển thị công khai (mục 2d). Kết nối mạng được dùng để hiển thị quảng cáo,
 kiểm tra bản cập nhật, xử lý giao dịch mua trong ứng dụng, bảng xếp hạng và thống kê sử dụng (xem mục 2a).</p>
 
 <h2>2. Quảng cáo (Google AdMob)</h2>
@@ -50,7 +50,25 @@ email hay thông tin cá nhân. Dữ liệu được mã hoá khi truyền. Xem
 <p><b>iOS</b> (từ bản 4.8): trò chơi cũng dùng Firebase Remote Config để nhận các công tắc kỹ thuật như trên; gửi kèm nguồn cài đặt (App Store), loại nền tảng và trạng thái chế độ thử nghiệm.</p>
 
 <h2>2c. Bảng xếp hạng (Firebase Authentication, App Check, Cloud Functions, Cloud Firestore)</h2>
-<p><b>Android và iOS</b> (từ bản 4.8): để có bảng xếp hạng tuần, bảng người dẫn đầu và thử thách tuần, trò chơi <b>đăng nhập ẩn danh</b> bằng Firebase Authentication — không cần tài khoản, không hỏi tên, email hay số điện thoại. Firebase tạo một <b>mã người dùng ẩn danh</b> (Firebase User ID) lưu trên thiết bị. Firebase App Check (Play Integrity trên Android, App Attest trên iOS) chỉ dùng để xác nhận yêu cầu đến từ bản trò chơi thật, chống gian lận. Máy chủ của chúng tôi (Cloud Functions + Cloud Firestore của Google, đặt tại Singapore) lưu: mã người dùng ẩn danh, nhân vật, số cảnh và số sao đạt được, kết quả thử thách tuần (số gà cứu, thời gian còn lại), mã quốc gia 2 chữ lấy từ cài đặt ngôn ngữ/vùng của thiết bị, và thứ hạng. Tên hiển thị trên bảng xếp hạng do trò chơi <b>tự sinh</b> (ví dụ «Gà Rơm 123»); người chơi không tự đặt tên. Địa chỉ IP được Firebase dùng khi xử lý yêu cầu để bảo mật và chống lạm dụng. Dữ liệu này chỉ dùng cho bảng xếp hạng và phần thưởng xu, không dùng cho quảng cáo và không bán hay chia sẻ cho bên thứ ba. Dữ liệu được mã hoá khi truyền. Muốn xoá dữ liệu bảng xếp hạng, hãy gửi email (mục 6). Xem <a href="https://firebase.google.com/docs/android/play-data-disclosure">dữ liệu Firebase thu thập</a>.</p>
+<p><b>Android và iOS</b> (từ bản 4.8): để có bảng xếp hạng tuần, bảng người dẫn đầu và thử thách tuần, trò chơi <b>đăng nhập ẩn danh</b> bằng Firebase Authentication — không cần tài khoản, không hỏi tên, email hay số điện thoại. Firebase tạo một <b>mã người dùng ẩn danh</b> (Firebase User ID) lưu trên thiết bị. Firebase App Check (Play Integrity trên Android, App Attest trên iOS) chỉ dùng để xác nhận yêu cầu đến từ bản trò chơi thật, chống gian lận. Máy chủ của chúng tôi (Cloud Functions + Cloud Firestore của Google, đặt tại Singapore) lưu: mã người dùng ẩn danh, nhân vật, số cảnh và số sao đạt được, kết quả thử thách tuần (số gà cứu, thời gian còn lại), mã quốc gia 2 chữ lấy từ cài đặt ngôn ngữ/vùng của thiết bị, và thứ hạng. Tên hiển thị trên bảng xếp hạng mặc định do trò chơi <b>tự sinh</b> (ví dụ «Gà Rơm 123»); từ bản 4.9 bạn có thể tự đặt tên (mục 2d). Tên hiển thị, cờ nước, số sao, số cảnh và hạng <b>hiển thị công khai cho mọi người chơi</b> trên bảng xếp hạng. Máy ở chế độ thử của nhà phát triển bị loại khỏi xếp hạng và thưởng. Địa chỉ IP được Firebase dùng khi xử lý yêu cầu để bảo mật và chống lạm dụng. Dữ liệu này chỉ dùng cho bảng xếp hạng và phần thưởng xu, không dùng cho quảng cáo và không bán hay chia sẻ cho bên thứ ba. Dữ liệu được mã hoá khi truyền. Thời gian lưu và cách xoá dữ liệu: mục 2e. Xem <a href="https://firebase.google.com/docs/android/play-data-disclosure">dữ liệu Firebase thu thập</a>.</p>
+
+<h2 id="ten-lr">2d. Tên tự đặt, báo cáo và chặn (từ bản 4.9)</h2>
+<ul>
+<li>Mặc định bạn có tên tự sinh (ví dụ «Gà Rơm 123»). Trong bảng xếp hạng (nút 🏅, rồi ✏️) bạn có thể tự đặt tên <b>3–16 ký tự</b> (chữ mọi thứ tiếng, số, khoảng trắng, _ . -; tiếng Trung, Nhật, Hàn từ 2 ký tự; không có dãy từ 5 chữ số trở lên), <b>tối đa 3 lần</b> trong suốt thời gian chơi; đã tự đặt thì không quay về tên tự sinh. <b>Đừng dùng tên thật</b>, số điện thoại hay thông tin cá nhân khác.</li>
+<li>Bằng cách đặt tên, bạn đồng ý quy định này. Máy chủ chặn từ tục, xúc phạm ở 11 thứ tiếng và tên mạo danh (PixPop, quản trị viên, Google, Apple, tên trò chơi…).</li>
+<li>Người chơi khác chỉ nhận tên hiển thị của bạn kèm một <b>mã công khai 12 ký tự</b> (băm từ mã ẩn danh); máy chủ không gửi mã người dùng Firebase cho người chơi khác.</li>
+<li>Chạm vào tên một người chơi khác để <b>🚩 báo cáo</b> tên. Máy chủ ghi nhật ký báo cáo gồm: mã công khai và tên của người bị báo, mã công khai của người báo, thời điểm và kết quả xử lý. Chỉ tính báo cáo của người có tài khoản ≥ 24 giờ và ≥ 5 sao; mỗi người tối đa 20 báo cáo mỗi ngày. <b>3 người khác nhau</b> báo cáo ⇒ tên về tên tự sinh và khoá đặt tên <b>7 ngày</b>.</li>
+<li>Bạn có thể <b>🚫 chặn</b> người chơi khác: bạn không còn thấy họ trên bảng xếp hạng. Danh sách chặn (tối đa 200 người) <b>chỉ lưu trên máy bạn</b>, không gửi lên máy chủ; có nút «Bỏ chặn tất cả».</li>
+<li>Khiếu nại báo cáo sai hoặc báo tên vi phạm: gửi email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a>.</li>
+</ul>
+
+<h2 id="xoa-du-lieu-lr">2e. Thời gian lưu và xoá dữ liệu</h2>
+<ul>
+<li>Hồ sơ xếp hạng trên máy chủ (mã người dùng ẩn danh, tên hiển thị, cờ nước, nhân vật, số cảnh, số sao, hạng, kết quả thử thách tuần, thưởng tuần) được giữ để bạn tiếp tục xếp hạng; nếu không có yêu cầu xoá thì <b>không tự xoá</b>.</li>
+<li>Nhật ký báo cáo tên <b>tự xoá sau 90 ngày</b>.</li>
+<li>Muốn xoá: gửi email tới <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> kèm tên hiển thị đang hiện trên bảng xếp hạng (nếu nhiều người trùng tên, chúng tôi có thể hỏi thêm cờ nước hoặc số sao để xác định đúng bạn). Trong vòng <b>30 ngày</b> kể từ khi nhận email, chúng tôi xoá hồ sơ xếp hạng, kết quả giải tuần và thử thách tuần, dữ liệu và nhật ký báo cáo liên quan tới bạn (báo cáo về tên bạn và báo cáo bạn đã gửi) và tài khoản đăng nhập ẩn danh, rồi trả lời qua email. Bản sao lưu tạm dùng để khôi phục khi xoá nhầm cũng được xoá trong thời hạn này. Lần sau mở bảng xếp hạng, trò chơi sẽ tạo hồ sơ mới từ đầu.</li>
+<li>Dữ liệu trên máy (xu, vật phẩm, tiến trình, danh sách chặn) do bạn tự xoá bằng cách gỡ trò chơi. Dữ liệu do Google AdMob và Google Analytics for Firebase thu thập được xử lý theo chính sách của Google (mục 2, 2a).</li>
+</ul>
 
 <h2>3. Sự đồng ý ở Châu Âu, Vương quốc Anh và Thuỵ Sĩ</h2>
 <p>Nếu bạn ở Khu vực kinh tế Châu Âu (EEA), Vương quốc Anh hoặc Thuỵ Sĩ, trò chơi hiển thị một bảng
@@ -78,13 +96,13 @@ Email: <b>nguyenluuhonghai@gmail.com</b><br>
 <hr>
 
 <h1>Privacy Policy — Hay Hero (English)</h1>
-<p><i>Last updated: December 16, 2026 · Developer: PixPop (Nguyen Luu Hong Hai)</i></p>
+<p><i>Last updated: December 19, 2026 · Developer: PixPop (Nguyen Luu Hong Hai)</i></p>
 <p class="nen">From version 4.8 the game is called <b>Hay Hero</b> internationally (formerly <b>Straw Fire</b>); the Vietnamese name remains <b>Lửa Rơm</b>. This policy covers the <b>Android version (Google Play)</b> and the <b>iOS version (App Store)</b>. Anything that applies to only one platform is marked «Android» or «iOS».</p>
 
 <h2>1. Data we collect</h2>
 <p>Hay Hero <b>requires an internet connection to play</b>. The game itself does <b>not</b> collect, store
 or share any personal information. Game progress (coins, items, levels) is saved locally on your device.
-From version 4.8, only <b>stars per scene and weekly challenge results</b> are sent to our server for the leaderboards (section 2c). The network connection is used to serve ads, check for updates, process in-app
+From version 4.8, only <b>stars per scene and weekly challenge results</b> are sent to our server for the leaderboards (section 2c). From version 4.9, if you <b>choose your own name</b> on the leaderboards, that name is also sent to our server and shown publicly (section 2d). The network connection is used to serve ads, check for updates, process in-app
 purchases, run the leaderboards and collect usage statistics (see section 2a).</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
@@ -122,7 +140,25 @@ developer's test mode is on. No name, email or other personal information is sen
 <p><b>iOS</b> (from version 4.8): the game also uses Firebase Remote Config to receive the same technical switches; it sends the install source (App Store), the platform type and the test-mode status.</p>
 
 <h2>2c. Leaderboards (Firebase Authentication, App Check, Cloud Functions, Cloud Firestore)</h2>
-<p><b>Android and iOS</b> (from version 4.8): for the weekly league, the top players board and the weekly challenge, the game <b>signs in anonymously</b> with Firebase Authentication — no account is needed and no name, email or phone number is asked. Firebase creates an <b>anonymous user ID</b> (Firebase User ID) stored on the device. Firebase App Check (Play Integrity on Android, App Attest on iOS) is used only to confirm that requests come from the genuine game, to prevent cheating. Our server (Google Cloud Functions and Cloud Firestore, located in Singapore) stores: the anonymous user ID, the hero, the scenes and stars earned, weekly challenge results (chicks saved, time left), a 2-letter country code taken from the device's region setting, and the ranks. Names shown on the boards are <b>generated by the game</b> (for example "Hen Hay 123"); players cannot enter their own names. Firebase uses the IP address when handling requests, for security and abuse prevention. This data is used only for the leaderboards and coin rewards, not for advertising, and is not sold or shared with third parties. Data is encrypted in transit. To have your leaderboard data deleted, email us (section 6). See <a href="https://firebase.google.com/docs/android/play-data-disclosure">what Firebase collects</a>.</p>
+<p><b>Android and iOS</b> (from version 4.8): for the weekly league, the top players board and the weekly challenge, the game <b>signs in anonymously</b> with Firebase Authentication — no account is needed and no name, email or phone number is asked. Firebase creates an <b>anonymous user ID</b> (Firebase User ID) stored on the device. Firebase App Check (Play Integrity on Android, App Attest on iOS) is used only to confirm that requests come from the genuine game, to prevent cheating. Our server (Google Cloud Functions and Cloud Firestore, located in Singapore) stores: the anonymous user ID, the hero, the scenes and stars earned, weekly challenge results (chicks saved, time left), a 2-letter country code taken from the device's region setting, and the ranks. Names shown on the boards are <b>generated by the game</b> by default (for example "Hen Hay 123"); from version 4.9 you can choose your own name (section 2d). Your display name, country flag, stars, scenes completed and rank are <b>shown publicly to all players</b> on the leaderboards. The developer's test devices are excluded from rankings and rewards. Firebase uses the IP address when handling requests, for security and abuse prevention. This data is used only for the leaderboards and coin rewards, not for advertising, and is not sold or shared with third parties. Data is encrypted in transit. How long data is kept and how to delete it: section 2e. See <a href="https://firebase.google.com/docs/android/play-data-disclosure">what Firebase collects</a>.</p>
+
+<h2 id="names-lr">2d. Custom names, reporting and blocking (from version 4.9)</h2>
+<ul>
+<li>By default you get a generated name (for example "Hen Hay 123"). On the leaderboards (🏅, then ✏️) you may choose your own name of <b>3–16 characters</b> (letters in any language, digits, spaces, _ . -; Chinese, Japanese and Korean from 2 characters; no runs of 5 or more digits), <b>up to 3 times</b> in total; once you set a name you cannot go back to a generated one. <b>Please do not use your real name</b>, phone number or other personal information.</li>
+<li>By setting a name you agree to these rules. The server blocks profanity and insults in 11 languages and impersonation (PixPop, administrators, Google, Apple, the game's name…).</li>
+<li>Other players only receive your display name together with a <b>12-character public code</b> (a hash of your anonymous ID); the server never sends your Firebase user ID to other players.</li>
+<li>Tap another player's name to <b>🚩 report</b> it. The server keeps a report log containing: the reported player's public code and name, the reporter's public code, the time and the outcome. Only reports from accounts at least 24 hours old with at least 5 stars count; each player can send up to 20 reports per day. After <b>3 different reporters</b> the name returns to a generated name and naming is locked for <b>7 days</b>.</li>
+<li>You can <b>🚫 block</b> other players: you will no longer see them on the leaderboards. The block list (up to 200 players) is <b>stored only on your device</b> and is not sent to our server; an "Unblock all" button is available.</li>
+<li>To appeal a wrong report or report a name, email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a>.</li>
+</ul>
+
+<h2 id="delete-lr">2e. Data retention and deletion</h2>
+<ul>
+<li>Your leaderboard profile on our server (anonymous user ID, display name, country flag, hero, scenes, stars, rank, weekly challenge results, weekly rewards) is kept so you can keep your ranking; without a deletion request it is <b>not deleted automatically</b>.</li>
+<li>Name report logs are <b>deleted automatically after 90 days</b>.</li>
+<li>To delete your data, email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> with the display name shown on the leaderboards (if several players share that name, we may ask for your country flag or star count to identify you). Within <b>30 days</b> of receiving your email we delete your leaderboard profile, weekly league and weekly challenge results, report data and logs related to you (reports about your name and reports you sent) and your anonymous sign-in account, and reply by email. The temporary backup kept to recover from a mistaken deletion is also deleted within that period. If you open the leaderboards again later, the game starts a new profile from scratch.</li>
+<li>Data on your device (coins, items, progress, block list) is removed when you uninstall the game. Data collected by Google AdMob and Google Analytics for Firebase is handled under Google's policies (sections 2 and 2a).</li>
+</ul>
 
 <h2>3. Consent in the EEA, the UK and Switzerland</h2>
 <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the game shows a consent
