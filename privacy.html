@@ -185,7 +185,7 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 
 <section id="vuzvuz" lang="vi">
 <h1>Vuz Vuz Chess</h1>
-<p><i>Áp dụng cho bản Android (Google Play) · Nhà phát triển: PixPop (Nguyễn Lưu Hồng Hải) · Cập nhật: 16/12/2026</i></p>
+<p><i>Áp dụng cho bản Android (Google Play) · Nhà phát triển: PixPop (Nguyễn Lưu Hồng Hải) · Cập nhật: 02/01/2027</i></p>
 <h2>1. Dữ liệu trên máy</h2>
 <p>Xu, món đã mua, cài đặt và ván đánh với máy chỉ lưu trên máy bạn; gỡ trò chơi là mất.</p>
 <h2>2. Quảng cáo (Google AdMob) và đồng ý</h2>
@@ -193,9 +193,9 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 <h2>3. Bảo vệ bản cài và cấu hình từ xa</h2>
 <p>Firebase Remote Config và Google Play Integrity: như mục 2b chung ở trên.</p>
 <h2>4. Đánh online</h2>
-<p>Trò chơi đăng nhập <b>ẩn danh</b> vào Firebase Authentication (không email, không tên thật, không mật khẩu). Khi đánh online, máy chủ PixPop (Cloud Functions, Realtime Database, Cloud Firestore của Google Cloud, đặt tại <b>Singapore — asia-southeast1</b>) nhận: mã người dùng ẩn danh, nước đi, thời gian nước đi, kết quả ván, đề nghị Bãi binh, mã nước 2 chữ của máy (chỉ để hiện cờ) và tên hiển thị. Ván đang đánh bị xoá khi ván kết thúc; tóm tắt ván xong được <b>giữ 90 ngày</b> để chống gian lận rồi tự xoá. <b>Khi không tìm được người chơi trong 20 giây, máy sẽ vào đánh thay</b>; ván với máy vẫn tính vào bảng xếp hạng. Firebase App Check (Google Play Integrity) chỉ cho bản tải từ Google Play gửi kết quả.</p>
+<p>Trò chơi đăng nhập <b>ẩn danh</b> vào Firebase Authentication (không email, không tên thật, không mật khẩu). Khi đánh online, máy chủ PixPop (Cloud Functions, Realtime Database, Cloud Firestore của Google Cloud, đặt tại <b>Singapore — asia-southeast1</b>) nhận: mã người dùng ẩn danh, nước đi, thời gian nước đi, kết quả ván, đề nghị Bãi binh, mã nước 2 chữ của máy (chỉ để hiện cờ) và tên hiển thị. Ván đang đánh bị xoá khi ván kết thúc; tóm tắt ván xong được <b>giữ 90 ngày</b> để chống gian lận rồi tự xoá. <b>Khi không tìm được người chơi trong 20 giây, máy sẽ vào đánh thay</b>; ván với máy vẫn tính vào bảng xếp hạng. Firebase App Check (Google Play Integrity) chỉ cho bản tải từ Google Play gửi kết quả. Máy chủ cũng nhận biểu cảm bạn gửi trong ván, khung tên và cờ hiệu bạn đang dùng để đối thủ nhìn thấy, và thời điểm cài trò chơi để giữ phần thưởng dành cho người dẫn đầu.</p>
 <h2>5. Bảng xếp hạng</h2>
-<p>Giải tuần và «Người dẫn đầu» hiển thị <b>công khai cho mọi người chơi</b>: tên hiển thị, cờ nước, số sao, hạng. Điểm do máy chủ tính từ kết quả ván. Máy ở chế độ thử của nhà phát triển bị loại khỏi xếp hạng và thưởng. Không gửi email, tên thật hay vị trí chính xác.</p>
+<p>Giải tuần và «Người dẫn đầu» hiển thị <b>công khai cho mọi người chơi</b>: tên hiển thị, cờ nước, số sao, hạng. Điểm do máy chủ tính từ kết quả ván. Máy ở chế độ thử của nhà phát triển bị loại khỏi xếp hạng và thưởng. Không gửi email, tên thật hay vị trí chính xác. Thử thách tuần: máy chủ lưu số ván đã vào, sao và hạng trong tuần của bạn. «Sức cờ» là điểm máy chủ tính từ kết quả các ván online để ghép người ngang sức, chỉ hiện cho chính bạn.</p>
 <h2 id="ten">6. Quy định đặt tên (tên hiển thị tự đặt)</h2>
 <ul>
 <li>Mặc định bạn có tên tự sinh (ví dụ «Hạc Sen 7740»). Bạn có thể tự đặt tên <b>3–16 ký tự</b> (chữ mọi thứ tiếng, số, khoảng trắng, _ . -), <b>tối đa 3 lần</b> trong suốt thời gian chơi; đã tự đặt thì không quay về tên tự sinh. <b>Đừng dùng tên thật</b>, số điện thoại hay thông tin cá nhân.</li>
@@ -205,7 +205,7 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 <li>Khiếu nại báo cáo sai hoặc báo tên vi phạm: gửi email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a>. Nhật ký báo cáo giữ tối đa <b>90 ngày</b> rồi tự xoá.</li>
 </ul>
 <h2 id="vuzvuz-xoa">7. Xoá dữ liệu</h2>
-<p>Gửi email tới <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> kèm tên hiển thị của bạn. Trong vòng <b>30 ngày</b> chúng tôi xoá hồ sơ xếp hạng (tên, sao, hạng, thưởng tuần), nhật ký báo cáo liên quan tới bạn và tài khoản đăng nhập ẩn danh, gỡ mã của bạn khỏi tóm tắt các ván đã đánh, rồi trả lời qua email. Không yêu cầu thì tên, hạng, sao không tự xoá (trừ tóm tắt ván và nhật ký báo cáo: tự xoá sau 90 ngày). Dữ liệu trên máy (mục 1) do bạn tự xoá bằng cách gỡ trò chơi.</p>
+<p>Gửi email tới <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> kèm tên hiển thị của bạn. Trong vòng <b>30 ngày</b> chúng tôi xoá hồ sơ xếp hạng (tên, sao, hạng, sức cờ, thử thách tuần, thưởng tuần), nhật ký báo cáo liên quan tới bạn và tài khoản đăng nhập ẩn danh, gỡ mã của bạn khỏi tóm tắt các ván đã đánh, rồi trả lời qua email. Không yêu cầu thì tên, hạng, sao không tự xoá (trừ tóm tắt ván và nhật ký báo cáo: tự xoá sau 90 ngày). Dữ liệu trên máy (mục 1) do bạn tự xoá bằng cách gỡ trò chơi.</p>
 <h2>8. Mua trong ứng dụng</h2>
 <p>Gói xu thanh toán qua Google Play Billing; PixPop không nhận thông tin thẻ.</p>
 <h2>9. Trẻ em</h2>
@@ -216,7 +216,7 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 <hr>
 <section id="vuzvuz-en" lang="en">
 <h1>Vuz Vuz Chess</h1>
-<p><i>Applies to the Android app (Google Play) · Developer: PixPop (Nguyen Luu Hong Hai) · Updated: December 16, 2026</i></p>
+<p><i>Applies to the Android app (Google Play) · Developer: PixPop (Nguyen Luu Hong Hai) · Updated: January 2, 2027</i></p>
 <h2>1. Data on your device</h2>
 <p>Coins, purchased items, settings and games against the computer are stored only on your device; uninstalling the game removes them.</p>
 <h2>2. Ads (Google AdMob) and consent</h2>
@@ -224,9 +224,9 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 <h2>3. Install protection and remote configuration</h2>
 <p>Firebase Remote Config and Google Play Integrity: as in general section 2b above.</p>
 <h2>4. Online play</h2>
-<p>The game signs in <b>anonymously</b> with Firebase Authentication (no email, no real name, no password). In online games, PixPop's server (Google Cloud Functions, Realtime Database and Cloud Firestore, located in <b>Singapore — asia-southeast1</b>) receives: an anonymous user ID, your moves, move times, game results, draw («Bãi binh») offers, your device's two-letter country code (only to show a flag) and your display name. Games in progress are deleted when they end; summaries of finished games are <b>kept for 90 days</b> to prevent cheating and then deleted automatically. <b>If no player is found within 20 seconds, a computer opponent takes their place</b>; games against the computer still count toward the leaderboard. Firebase App Check (Google Play Integrity) lets only the genuine app from Google Play submit results.</p>
+<p>The game signs in <b>anonymously</b> with Firebase Authentication (no email, no real name, no password). In online games, PixPop's server (Google Cloud Functions, Realtime Database and Cloud Firestore, located in <b>Singapore — asia-southeast1</b>) receives: an anonymous user ID, your moves, move times, game results, draw («Bãi binh») offers, your device's two-letter country code (only to show a flag) and your display name. Games in progress are deleted when they end; summaries of finished games are <b>kept for 90 days</b> to prevent cheating and then deleted automatically. <b>If no player is found within 20 seconds, a computer opponent takes their place</b>; games against the computer still count toward the leaderboard. Firebase App Check (Google Play Integrity) lets only the genuine app from Google Play submit results. The server also receives the emotes you send during a game, the name frame and banner you use so your opponent can see them, and the time the game was installed, which is used to keep a reward for leaderboard leaders.</p>
 <h2>5. Leaderboards</h2>
-<p>The weekly league and Top Players <b>are shown publicly to all players</b>: display name, country flag, stars and rank. Scores are calculated by the server from game results. The developer's test devices are excluded from rankings and rewards. No email, real name or precise location is sent.</p>
+<p>The weekly league and Top Players <b>are shown publicly to all players</b>: display name, country flag, stars and rank. Scores are calculated by the server from game results. The developer's test devices are excluded from rankings and rewards. No email, real name or precise location is sent. Weekly Challenge: the server stores the number of games you entered, your stars and your rank for the week. "Strength" is a score calculated by the server from your online results to match players of similar strength. It is shown only to you.</p>
 <h2 id="names">6. Naming rules (custom display names)</h2>
 <ul>
 <li>By default you get a generated name (for example "Crane Lotus 7740"). You may choose your own name of <b>3–16 characters</b> (letters in any language, digits, spaces, _ . -), <b>up to 3 times in total</b>; once you set a name you cannot go back to a generated one. <b>Please do not use your real name</b>, phone number or other personal information.</li>
@@ -236,7 +236,7 @@ Address: Apartment HR2C.3A.04, Floor 4, Block C, Ecogreen Apartments, 107 Nguyen
 <li>To appeal a wrong report or report a name, email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a>. Report logs are kept for up to <b>90 days</b> and then deleted automatically.</li>
 </ul>
 <h2 id="vuzvuz-delete">7. Deleting your data</h2>
-<p>Email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> with your display name. Within <b>30 days</b> we delete your leaderboard profile (name, stars, rank, weekly rewards), report logs related to you and your anonymous sign-in account, remove your ID from the summaries of games you played, and reply by email. Without a request, names, ranks and stars are not deleted automatically (except game summaries and report logs, which are deleted after 90 days). Data on your device (section 1) is removed when you uninstall the game.</p>
+<p>Email <a href="mailto:nguyenluuhonghai@gmail.com">nguyenluuhonghai@gmail.com</a> with your display name. Within <b>30 days</b> we delete your leaderboard profile (name, stars, rank, strength, weekly challenge, weekly rewards), report logs related to you and your anonymous sign-in account, remove your ID from the summaries of games you played, and reply by email. Without a request, names, ranks and stars are not deleted automatically (except game summaries and report logs, which are deleted after 90 days). Data on your device (section 1) is removed when you uninstall the game.</p>
 <h2>8. In-app purchases</h2>
 <p>Coin packs are paid through Google Play Billing; PixPop does not receive card details.</p>
 <h2>9. Children</h2>
